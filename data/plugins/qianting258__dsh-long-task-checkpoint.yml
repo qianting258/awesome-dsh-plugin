@@ -1,0 +1,6 @@
+url: https://github.com/qianting258/dsh-long-task-checkpoint
+name: qianting258/dsh-long-task-checkpoint
+category: workflow
+description:
+  en: Durable checkpoints and safe resume for long-running DeepSeek Harness tasks, with side-effect guards and resume target selection.
+  zh: 为 DeepSeek Harness 提供长任务断点、副作用幂等保护、安全恢复和恢复目标选择。
